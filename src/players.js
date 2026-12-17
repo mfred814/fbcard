@@ -1,0 +1,48 @@
+const players = [
+  {
+    name: 'Lionel Messi',
+    team: 'Inter Miami CF',
+    nationality: 'Argentina',
+    jerseyNumber: 10,
+    age: 39,
+    image: 'https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=900&q=85',
+    rating: 93,
+    position: 'RW',
+    accent: '#8bd7cb',
+  },
+  {
+    name: 'Cristiano Ronaldo',
+    team: 'Al Nassr FC',
+    nationality: 'Portugal',
+    jerseyNumber: 7,
+    age: 41,
+    image: 'https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=900&q=85',
+    rating: 91,
+    position: 'ST',
+    accent: '#eccb83',
+  },
+  {
+    name: 'Kylian Mbappé',
+    team: 'Real Madrid CF',
+    nationality: 'France',
+    jerseyNumber: 10,
+    age: 27,
+    image: 'https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=900&q=85',
+    rating: 92,
+    position: 'ST',
+    accent: '#9cc9f1',
+  },
+  {
+    name: 'Erling Haaland',
+    team: 'Manchester City',
+    nationality: 'Norway',
+    jerseyNumber: 9,
+    age: 26,
+    image: 'https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=900&q=85',
+    rating: 91,
+    position: 'ST',
+    accent: '#a9db8d',
+  },
+]
+
+export default players
